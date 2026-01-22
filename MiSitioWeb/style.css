@@ -1,0 +1,30 @@
+/* Estilos Generales */
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 0; padding: 0; background-color: #f0f2f5; color: #333; }
+.container { width: 85%; max-width: 1000px; margin: 30px auto; background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+
+/* Navegación */
+nav { background: #2c3e50; padding: 1rem; text-align: center; position: sticky; top: 0; z-index: 1000; }
+nav a { color: #ecf0f1; margin: 0 15px; text-decoration: none; font-weight: 500; transition: color 0.3s; }
+nav a:hover { color: #3498db; }
+
+/* Home */
+.profile-img { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; border: 5px solid #3498db; display: block; margin: 0 auto 20px; }
+.text-center { text-align: center; }
+
+/* Tabla de Skills */
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { padding: 15px; text-align: left; border-bottom: 1px solid #ddd; }
+th { background-color: #3498db; color: white; }
+
+/* Proyectos */
+.project { margin-bottom: 40px; border-bottom: 2px solid #f0f2f5; padding-bottom: 20px; }
+.project img { width: 100%; max-width: 500px; border-radius: 8px; margin-top: 10px; }
+
+/* Formulario */
+form { display: grid; gap: 15px; }
+input, textarea { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; }
+button { background: #3498db; color: white; padding: 12px; border: none; border-radius: 6px; cursor: pointer; font-size: 1.1rem; }
+button:hover { background: #2980b9; }
+
+/* Botón Volver */
+.btn-back { display: inline-block; margin-top: 20px; color: #3498db; text-decoration: none; font-weight: bold; }
